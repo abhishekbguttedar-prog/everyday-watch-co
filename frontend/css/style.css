@@ -1,0 +1,233 @@
+/* Everyday Watch Co. - Main Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* Navigation */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a7a7a7;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #b20d25;
+}
+
+.nav-login {
+    border: 1px solid #a70d25;
+    padding: 11px 25px;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: calc(100vh - 145px);
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    overflow: hidden;
+}
+
+.hero-content {
+    animation: fadeIn 1s ease;
+}
+
+.eyebrow {
+    color: #bd1730;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 85px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    color: #a70d25;
+}
+
+.hero-description {
+    color: #a8a8a8;
+    max-width: 460px;
+    line-height: 1.9;
+    margin: 25px 0 35px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 16px 25px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #a70d25;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #d01836;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid #777;
+    color: white;
+}
+
+.btn-secondary:hover {
+    border-color: #a70d25;
+    color: #d01836;
+}
+
+/* Hero Image */
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 530px;
+    height: 530px;
+    object-fit: cover;
+    border-radius: 4px;
+    filter: grayscale(30%);
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.6);
+    animation: imageReveal 1.2s ease;
+}
+
+/* Footer */
+
+footer {
+    background: #080808;
+    border-top: 1px solid #292929;
+    text-align: center;
+    padding: 22px;
+    color: #777;
+    font-size: 12px;
+}
+
+/* Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes imageReveal {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px 5%;
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 6%;
+        text-align: center;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+}

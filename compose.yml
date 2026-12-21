@@ -1,0 +1,32 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: everyday-watch-backend:v2
+    container_name: ewc-backend
+    env_file:
+      - .env
+    environment:
+      DB_HOST: ewc-db
+    ports:
+      - "127.0.0.1:5002:5000"
+    networks:
+      - ewc-network
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    image: everyday-watch-frontend:v2
+    container_name: ewc-frontend
+    ports:
+      - "127.0.0.1:8082:80"
+    networks:
+      - ewc-network
+    depends_on:
+      - backend
+
+networks:
+  ewc-network:
+    external: true

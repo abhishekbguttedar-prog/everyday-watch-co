@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collection | Everyday Watch Co.</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        EVERYDAY<span> WATCH CO.</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Collection</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html" class="nav-login">Login</a>
+    </nav>
+</header>
+
+<main style="padding: 60px 8%;">
+    <p style="color:#b20d25; letter-spacing:3px;">
+        OUR TIMEPIECES
+    </p>
+
+    <h1 style="margin:15px 0 35px;">
+        THE COLLECTION
+    </h1>
+
+    <p id="loading">Loading our watches...</p>
+
+    <div id="products-container"
+         style="display:grid;
+                grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+                gap:25px;">
+    </div>
+
+    <p id="error" style="color:#ff5555;"></p>
+</main>
+
+<script src="js/products.js"></script>
+
+</body>
+</html>
