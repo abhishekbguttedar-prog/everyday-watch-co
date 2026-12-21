@@ -9,3 +9,4 @@ class Config:
     DB_NAME = os.getenv("POSTGRES_DB")
     DB_USER = os.getenv("POSTGRES_USER")
     DB_PASSWORD = os.getenv("POSTGRES_PASSWORD")
+    JWT_SECRET = os.getenv("JWT_SECRET")

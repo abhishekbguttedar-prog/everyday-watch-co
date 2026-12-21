@@ -1,12 +1,14 @@
 from flask import Flask, jsonify
 from flask_cors import CORS
 from backend.routes.product_routes import product_bp
+from backend.routes.auth_routes import auth_bp
 
 app = Flask(__name__)
 
 CORS(app)
 
 app.register_blueprint(product_bp)
+app.register_blueprint(auth_bp)
 
 
 @app.route("/", methods=["GET"])
