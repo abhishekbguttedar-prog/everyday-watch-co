@@ -21,7 +21,7 @@ services:
     image: everyday-watch-frontend:v2
     container_name: ewc-frontend
     ports:
-      - "127.0.0.1:8082:80"
+      - "8082:80"
     networks:
       - ewc-network
     depends_on:
