@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -15,31 +16,44 @@
 
     <nav>
         <a href="index.html">Home</a>
-        <a href="products.html">Collection</a>
+        <a href="products.html" class="active">Collection</a>
         <a href="cart.html">Cart</a>
         <a href="login.html" class="nav-login">Login</a>
     </nav>
 </header>
 
-<main style="padding: 60px 8%;">
-    <p style="color:#b20d25; letter-spacing:3px;">
-        OUR TIMEPIECES
-    </p>
+<main class="collection-page">
 
-    <h1 style="margin:15px 0 35px;">
-        THE COLLECTION
-    </h1>
+    <section class="collection-hero">
+        <p class="collection-label">TIMELESS DESIGN · EXCEPTIONAL CRAFT</p>
+        <h1>THE ART OF <span>TIME</span></h1>
+        <p class="collection-description">
+            Discover our collection of carefully selected timepieces,
+            designed for every moment that matters.
+        </p>
+    </section>
 
-    <p id="loading">Loading our watches...</p>
+    <section class="collection-products">
+        <div class="collection-heading">
+            <div>
+                <p class="collection-label">OUR SELECTION</p>
+                <h2>Explore the Collection</h2>
+            </div>
+            <span class="collection-tag">EVERYDAY WATCH CO.</span>
+        </div>
 
-    <div id="products-container"
-         style="display:grid;
-                grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-                gap:25px;">
-    </div>
+        <p id="loading">Discovering our timepieces...</p>
 
-    <p id="error" style="color:#ff5555;"></p>
+        <div id="products-container" class="products-grid"></div>
+
+        <p id="error" class="product-error"></p>
+    </section>
+
 </main>
+
+<footer>
+    <p>© 2026 Everyday Watch Co. All Rights Reserved.</p>
+</footer>
 
 <script src="js/products.js"></script>
 
